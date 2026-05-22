@@ -1,0 +1,77 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Mono", monospace;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(139, 219, 219);
+    width: 100vw;
+    height: 10vh;
+}
+#logo{
+   width: 70px;
+   height: auto;
+   margin: 2vw;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    color: aliceblue;
+}
+#botaocabeçalho{
+    border-radius: 20px;
+    margin: 3vw;
+    background-color: rgb(201, 135, 96);
+    height: 5vh;
+    width: 8vw;
+    color: aliceblue;
+    border: 10px;
+}
+main{
+    display: flex;
+    width: 100vw;
+    height: 80vh;
+}
+#esquerda{
+    background-color: rgb(255, 231, 152);
+    width: 50vw;
+    height: 80vh;
+    display: flex;
+    align-items: left;
+    padding: 20px;
+    justify-content: center;
+    flex-direction: column;
+    color: rgb(194, 194, 194);
+    gap: 5px;
+}
+#botaocorpo{
+    border-radius: 20px;
+    background-color: rgb(139, 219, 219);
+    height: 5vh;
+    width: 8vw;
+    color: aliceblue;
+    border: 10px;
+    align-items: left;
+}
+#direita{
+    background-color: rgb(255, 251, 239);
+    width: 50vw;
+    height: 80vh;
+    display: flex;
+    align-items: left;
+    padding: 20px;
+    justify-content: center;
+    flex-direction: column;
+    color: rgb(194, 194, 194);
+    gap: 5px;
+}
+footer{
+    width: 100vw;
+    height: 10vh;
+    background-color: rgb(139, 219, 219);
+}
